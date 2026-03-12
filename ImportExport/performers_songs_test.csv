@@ -1,0 +1,49 @@
+artist_name,song_index,song_name,bpm,appearance
+Band A,1,Good Life,120,0xFF0000
+Band A,2,Hit Song,128,0xFF0000
+Band A,3,Ballad,72,0xFF0000
+Band A,4,Firelight,124,0xFF0000
+Band A,5,Midnight Run,126,0xFF0000
+Band A,6,Neon Sky,122,0xFF0000
+Band A,7,Falling,118,0xFF0000
+Band A,8,Hurricane,132,0xFF0000
+Band A,9,Echoes,115,0xFF0000
+Band A,10,Afterglow,128,0xFF0000
+Band A,11,Wide Awake,128,0xFF0000
+Band A,12,Hold On,126,0xFF0000
+Band A,13,Gravity,124,0xFF0000
+Band A,14,Lights Out,122,0xFF0000
+Band A,15,Stay,120,0xFF0000
+Band A,16,On & On,126,0xFF0000
+Band A,17,Home,90,0xFF0000
+Band A,18,Another Day,128,0xFF0000
+Band A,19,Runaway,130,0xFF0000
+Band A,20,Finale,132,0xFF0000
+Singer B,1,Opener,130,0x0000FF
+Singer B,2,Single,126,0x0000FF
+Singer B,3,Duet,110,0x0000FF
+Singer B,4,Encore,132,0x0000FF
+Singer B,5,Moonlight,118,0x0000FF
+Singer B,6,Heartbeat,124,0x0000FF
+Singer B,7,Mirrors,116,0x0000FF
+Singer B,8,Closer,122,0x0000FF
+DJ C,1,Intro Drop,128,0xFF00FF
+DJ C,2,Bassline,128,0xFF00FF
+DJ C,3,Strobe,130,0xFF00FF
+DJ C,4,Pulse,126,0xFF00FF
+DJ C,5,Waveform,124,0xFF00FF
+DJ C,6,Night Drive,122,0xFF00FF
+DJ C,7,Voltage,132,0xFF00FF
+DJ C,8,Switch,126,0xFF00FF
+DJ C,9,Switch 2,126,0xFF00FF
+DJ C,10,Switch 3,126,0xFF00FF
+DJ C,11,Switch 4,126,0xFF00FF
+DJ C,12,Switch 5,126,0xFF00FF
+DJ C,13,Switch 6,126,0xFF00FF
+DJ C,14,Switch 7,126,0xFF00FF
+DJ C,15,Switch 8,126,0xFF00FF
+DJ C,16,Switch 9,126,0xFF00FF
+DJ C,17,Outro,120,0xFF00FF
+Duo D,1,Soft Start,100,0x000000
+Duo D,2,Upbeat,124,0x000000
+Duo D,3,Goodnight,90,0x000000
