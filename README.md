@@ -139,4 +139,4 @@ BuildShowfileMagic/
 
 ## License
 
-No license file is included in this repo yet.
+MIT. See [LICENSE](LICENSE).
