@@ -1,5 +1,5 @@
 ---------------------------------------------------------------------------------------------
--- MirrorPanTilt.lua  By Camel Huang
+-- MirrorPanTilt.lua  By Yi-Cian (Camel) Huang
 -- v0.2 - Mirror Pan/Tilt of current selection by selection-order pairing.
 --
 -- Algorithm:

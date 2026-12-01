@@ -1,5 +1,5 @@
 ---------------------------------------------------------------------------------------------
--- BuildShowfileMagic_Views.lua  By Camel Huang
+-- BuildShowfileMagic_Views.lua  By Yi-Cian (Camel) Huang
 -- v2.4 - BuildShowfileMagic v2.3 plus per-song Effect View binding on Cue 0.5
 --
 -- Differences vs. v2.3:

@@ -1,5 +1,5 @@
 -- EffectViews_SingleArtist_ByPairs_UsingViewButton.lua (no BOM)
--- By Camel Huang
+-- By Yi-Cian (Camel) Huang
 -- Single-artist version (no CSV):
 --   Inputs: ViewButton x.y, /screen=z, start View number, artist name, song count.
 --   Behavior: two songs per view (last single if odd), using Down navigation with small delays.

@@ -1,4 +1,4 @@
--- Effects_Create.lua  By Camel Huang
+-- Effects_Create.lua  By Yi-Cian (Camel) Huang
 -- Standalone plugin: create empty Effect pool slots from CSV.
 -- Extracted from BuildShowfileMagic_Views so you can re-run effect creation
 -- independently (e.g. to fix spacing) without rebuilding sequences/executors.

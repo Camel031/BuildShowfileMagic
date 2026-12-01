@@ -1,5 +1,5 @@
 ---------------------------------------------------------------------------------------------
--- BuildShowfileMagic.lua By Camel Huang
+-- BuildShowfileMagic.lua By Yi-Cian (Camel) Huang
 -- v2.3 - Sequences (Headers+Colors), Row Shift, Page/Executor Assign per Artist,
 --        Create Empty Effects per Song (always overwrite), English-only comments
 --

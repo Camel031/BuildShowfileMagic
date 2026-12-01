@@ -1,4 +1,4 @@
--- PatchCueCmd.lua  By Camel Huang
+-- PatchCueCmd.lua  By Yi-Cian (Camel) Huang
 -- Rewrites Cue 0.5 /cmd on existing song Sequences WITHOUT rebuilding anything
 -- else. Use this on sequences already created by BuildShowfileMagic_Views when the
 -- ViewButton list, View numbering or SpecialMaster index changes.

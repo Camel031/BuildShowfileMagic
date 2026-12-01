@@ -1,4 +1,4 @@
--- EffectViews_Generate.lua  By Camel Huang
+-- EffectViews_Generate.lua  By Yi-Cian (Camel) Huang
 -- v1.0 - Generate one Effect View per song from an exported View template.
 
 local cmd = gma.cmd
