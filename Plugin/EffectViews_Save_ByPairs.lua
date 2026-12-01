@@ -99,7 +99,7 @@ function EffectViews_SingleArtist_ByPairs_UsingViewButton()
       -- after first page: align to song 3 if exists
       if songs >= 3 then press_down(2, 90) end
     else
-      -- subsequent pages: if more pages remain, Down x1 (each Down ¡§jumps two songs¡¨ by selection)
+      -- subsequent pages: if more pages remain, Down x1 (each Down "jumps two songs" by selection)
       local next_i = i + (has_pair and 2 or 1)
       if next_i <= songs then press_down(1, 90) end
     end

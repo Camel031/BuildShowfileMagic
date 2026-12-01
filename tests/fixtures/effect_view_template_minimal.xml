@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MA>
+  <View index="100" name="Template" display_mask="8">
+    <Appearance Color="00ffff" />
+    <Widget index="0" type="454e4749" display_nr="3" anz_rows="8" anz_cols="3" />
+    <Widget index="2" type="56494557" display_nr="3" scroll_offset="99" scroll_index="105" />
+    <Widget index="3" type="454e4749" display_nr="3" has_scrollfocus="true" scroll_offset="2580" scroll_index="2658" />
+  </View>
+</MA>

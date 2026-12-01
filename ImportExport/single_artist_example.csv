@@ -1,0 +1,17 @@
+artist_name,song_index,song_name,bpm,appearance
+Example Artist,1,Overture,96,0x00A0FF
+Example Artist,2,City Lights,124,0x00A0FF
+Example Artist,3,Paper Planes,118,0xFFB000
+Example Artist,4,Undertow,88,0xFFB000
+Example Artist,5,Static,140,0xFF0040
+Example Artist,6,Slow Burn,72,0xFF0040
+Example Artist,7,Rooftops,128,0x00FF80
+Example Artist,8,Glass House,110,0x00FF80
+Example Artist,8.5,Interlude,100,0x404040
+Example Artist,9,Northbound,132,0x8000FF
+Example Artist,10,Tidal,120,0x8000FF
+Example Artist,11,Ember & Ash,126,0xFF6000
+Example Artist,12,Last Train,116,0xFF6000
+Example Artist,13,Daybreak,122,0xFFFFFF
+Example Artist,14,Homecoming,90,0xFFFFFF
+Example Artist,15,Curtain Call,128,0xFFFFFF
