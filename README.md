@@ -6,6 +6,10 @@ All plugins target grandMA2 3.9.6x (the plugin XML files use the 3.9.60 and 3.9.
 
 ## Example
 
+![grandMA2 onPC 3.9.60 sequence pool after running BuildShowfileMagic on the sample setlist with start sequence 1: an artist header followed by its songs, colored per artist](docs/images/sequence-pool.png)
+
+The screenshot is from grandMA2 onPC 3.9.60 with an empty show, after running the plugin on the sample setlist with start sequence 1 (other answers left at their defaults). Band A's header sits at 1 and its 20 songs fill the rest of the row and the next, Singer B starts at 33, and each song carries its CSV color.
+
 The repo ships with a sample setlist, [`ImportExport/performers_songs_test.csv`](ImportExport/performers_songs_test.csv) (four made-up artists, 48 songs). Running `BuildShowfileMagic` on it with the default answers (start sequence 311, page 1, executor 1, effect 1, step 40) produces this sequence pool. Header sequences are shown in brackets, songs as their `S<index>` prefix:
 
 | Row | +0 | +1 | +2 | +3 | +4 | +5 | +6 | +7 | +8 | +9 | +10 | +11 | +12 | +13 | +14 | +15 |
